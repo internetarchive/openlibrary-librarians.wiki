@@ -1,1 +1,1 @@
-Welcome to the openlibrary-librarians wiki!
+* [Useful Resources](https://github.com/internetarchive/openlibrary-librarians/wiki/Useful-Resources)
