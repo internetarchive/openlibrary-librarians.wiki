@@ -14,6 +14,9 @@ A full list of all identifiers can be found at link:https://openlibrary.org/conf
 
 == Important identifiers
 
+==== Internet Archive
+Super-librarians may add eligible items from archive.org by adding the item identifier to edition record. Only one Internet Archive identifier may be added to an edition record. Patron-uploaded items are not eligible to be linked from Open Library.
+
 ==== ISBN
 ISBN stands for International Standard Book Number, which consists of a numerical code and an alphanumeric checksum. It is the most commonly used identifier for books published after 1966. The format of ISBN changed three times so far:
 
